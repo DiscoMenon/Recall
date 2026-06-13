@@ -1,0 +1,76 @@
+[00:00 - 00:05] create a corresponding vertices in these and if there comes in the same close you can
+[00:05 - 00:06] add edge.
+[00:06 - 00:14] So, in that way in any way you can construct like you can say that you just need to give
+[00:14 - 00:18] a mapping from this problem to your new problem.
+[00:18 - 00:23] How you can construct a graph out of this sad problem?
+[00:23 - 00:28] If you are taking a sad problem, you can take any problem you can take either what is
+[00:28 - 00:30] the cover or the meeting say whatever you want.
+[00:30 - 00:37] But only the thing is the problem need to be already not to be NP complete that is it.
+[00:37 - 00:41] And here what we are trying to do that we are replicating that same thing but in terms
+[00:41 - 00:42] of graph.
+[00:42 - 00:49] Now, once we generated or once we created the graph, you can add more vertices or you can
+[00:49 - 00:58] add more edges but it should have a proper general way or it should have a proper justification
+[00:58 - 01:05] suppose instead of 1 meter over there in sad like x1, you can create 2 instead of that
+[01:05 - 01:06] 1.
+[01:06 - 01:16] But or else you can just create 1 cycle, see 3 cycle instead of that 1 c, see 1 x1.
+[01:16 - 01:23] So, correspond, there should exist a 1 to 1 mapping that same and this need to be like
+[01:23 - 01:30] all normally do over that means if there exist, if there is in 3 set, if there is x suppose
+[01:30 - 01:32] n x are there.
+[01:32 - 01:39] Here also you should be able to map into like 3 and 4 or any type of x.
+[01:39 - 01:46] Like you do not have to worry about that complexity, you just need to convert that 3 set problem
+[01:46 - 01:47] into here.
+[01:47 - 01:53] For every little over there here you can do either you can simply add 1 vertex or you
+[01:53 - 02:01] can add 1 small tree or you can add anything, you can just make a sub graph for the corresponding
+[02:01 - 02:02] x.
+[02:02 - 02:06] So, in that way you are going to construct a new graph.
+[02:06 - 02:15] So, once we got the new graph, now the problem is now whatever the solution is there in 3 set
+[02:15 - 02:23] that if there is a S solution, then here also it should be P C F colorable.
+[02:23 - 02:29] If it is, if there is no solution over there, then this I do not so you should then you
+[02:29 - 02:30] would not get any solution.
+[02:30 - 02:35] So, this is the connection of this is the mapping that how we are connecting one problem
+[02:35 - 02:41] there in either like if there is a 1 to 1 mapping definitely if I have a if we have a 1 to
+[02:41 - 02:46] 1 mapping, if I have a solution definitely you should also will get a solution.
+[02:46 - 02:48] So, this there is a 1 to 1 mapping.
+[02:48 - 02:52] So, if I have a no solution definitely you should also get a no solution.
+[02:52 - 02:59] So, that is the idea we are trying to connect a problem with a existing problem.
+[02:59 - 03:08] So, you can for these you can refer like click to vertex cover, 3 set to vertex cover,
+[03:08 - 03:13] all these general how we can convert 1 graph problem to another, then we will get an
+[03:13 - 03:17] idea that how we can convert 1 problem to another.
+[03:17 - 03:25] So, now you your task is to go through the P C F colorable, just learn a little bit about
+[03:25 - 03:32] that and you need to know what just graph hierarchy and you need to know the what kind of
+[03:32 - 03:34] graph that we need to get it move.
+[03:34 - 03:39] So, once we are converting 3 set problem to some graph structure this graph has to be
+[03:39 - 03:44] codel by vertex graph right because we are trying to solve it for codel by vertex graph.
+[03:44 - 03:51] So, you need to know what is codel by vertex graph and just know a little bit about what
+[03:51 - 03:56] other properties are there in the codel by vertex graph and also you just need to know what
+[03:56 - 03:58] other reductions are possible.
+[03:59 - 04:04] Like you need to know that how we can reduce how these reductions works.
+[04:04 - 04:12] So, for that you can just try some examples like work on some practice some examples.
+[04:12 - 04:18] If you if you are simply typing from graph problems reductions you will get lot of basic
+[04:18 - 04:27] reductions or else you can just refer in reduction to the theory of computation computation.
+[04:27 - 04:35] In that chapter 7 they are also mentioning lot of reduction ok in that in chapter 7 that
+[04:35 - 04:43] textbook is SIP, SIP, SER.
+[04:43 - 04:48] In that textbook chapter 7 there are some reductions which is mentioned over there.
+[04:48 - 04:56] So, you can read that little bit and you can try to find a reduction from any problem
+[04:56 - 04:57] to this problem.
+[04:57 - 05:03] Our task is to problem treatment is this we need to find a PCF coloring PCF3 coloring.
+[05:03 - 05:11] We have only three color and with these three color we need to color this codel by vertex
+[05:11 - 05:12] graph.
+[05:12 - 05:16] The done you would be able to come up with an algorithm or we need to show that this is
+[05:16 - 05:17] a bit complicated.
+[05:17 - 05:24] So, our problem statement is we need to find a solution for this whole by codel by vertex
+[05:24 - 05:25] graph.
+[05:25 - 05:37] Now, this today is penance tape you can start exploring this and we can meet on Friday.
+[05:37 - 05:44] Then if you have any doubt in between you can just text me or you can call me I will give
+[05:44 - 05:47] my number in chat.
+[05:47 - 06:05] And send a message in words up so that if there is anything you can just send a message.
+[06:05 - 06:14] Then we can meet on Friday mostly at these days or if there are any updates added you know
+[06:14 - 06:18] because all the meetings will come suddenly.
+[06:18 - 06:24] So, this might not be a pre-planning so I will be able to give it that time.
+[06:24 - 06:30] So, you can just thing me in words up.
+[06:30 - 06:37] Then what if you have any query or any doubt don't hesitate to ask even if it is in a silly
+[06:37 - 06:40] doubts or anything you are just learning.
+[06:40 - 06:47] So, do ask.
+[06:47 - 06:48] So, Friday.
+[06:48 - 06:50] Start explore all these things.
+[06:50 - 06:57] Then Saturday Sunday we can try to explore from one problem to that.

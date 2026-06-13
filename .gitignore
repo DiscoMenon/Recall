@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+dist/
+build/
+*.mp3
+*.wav
+*.mp4
+.cache/

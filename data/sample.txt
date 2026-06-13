@@ -1,0 +1,7 @@
+Alice: Okay let's get started. We need to decide on the tech stack for the new dashboard.
+Bob: I think we should go with React. It's what the team knows best.
+Alice: Agreed. Bob, can you set up the boilerplate by Friday?
+Bob: Sure. I'll also need the API docs from the backend team.
+Alice: I'll get those to you by Wednesday. One open question — do we need mobile support?
+Bob: Not decided yet. Let's revisit next week.
+Alice: Alright. Next meeting is Thursday 3pm.
